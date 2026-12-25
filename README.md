@@ -1,46 +1,63 @@
-# Zalo Unread Messages (MCP)
+<div align="center">
 
-Đọc và tóm tắt tin nhắn Zalo **có bật thông báo nhưng chưa đọc** (read-only, không gắn cờ đã đọc trên Zalo PC) — dùng với Claude, Claude Code, Cursor, Codex, Gemini CLI, Antigravity... qua giao thức MCP.
+# 📬 Zalo Unread Messages — MCP Server
 
-- **GitHub:** https://github.com/phuongnv2k/zalo-unread-mcp
+**Đọc và tóm tắt tin nhắn Zalo chưa đọc, ngay trong Claude / Cursor / Codex...**
+
+[![npm](https://img.shields.io/npm/v/zalo-unread-mcp?color=cb3837&label=npm&logo=npm)](https://www.npmjs.com/package/zalo-unread-mcp)
+[![platform](https://img.shields.io/badge/platform-Windows%2064--bit-0078D6?logo=windows)](#cài-đặt-không-cần-python)
+[![license](https://img.shields.io/badge/license-personal%20use-lightgrey)](#lưu-ý)
+[![GitHub](https://img.shields.io/badge/GitHub-repo-181717?logo=github)](https://github.com/phuongnv2k/zalo-unread-mcp)
+
+</div>
+
+---
+
+Đọc và tóm tắt tin nhắn Zalo **có bật thông báo nhưng chưa đọc** — **read-only**, **không gắn cờ đã đọc** trên Zalo PC. Dùng được với Claude Desktop, Claude Code, Cursor, Codex CLI, Gemini CLI, Antigravity... qua giao thức [MCP](https://modelcontextprotocol.io/).
+
+> ⚠️ Yêu cầu: **Windows 64-bit**, đã cài và đăng nhập **Zalo PC**.
+
+## 🚀 Cài đặt (không cần Python)
+
+Chọn 1 trong 3 cách — cách nào cũng tự dò các app AI có trên máy và tự ghi cấu hình MCP server, không cần sửa file tay.
+
+| Cách | Dùng khi | Thao tác |
+|---|---|---|
+| **npx** | Có sẵn Node.js | `npx -y zalo-unread-mcp` |
+| **`.mcpb`** | Chỉ dùng Claude Desktop | Tải [`zalo-unread-mcp.mcpb`](zalo-unread-mcp.mcpb) → **Settings → Extensions** → kéo thả vào |
+| **`.exe`** | App khác (Claude Code, Cursor, Codex, Gemini CLI, Antigravity...) | Tải [`zalo-unread-mcp.exe`](zalo-unread-mcp.exe) → bấm đúp chạy |
+
+Sau khi cài, **thoát hẳn** app AI rồi mở lại để nhận cấu hình mới.
+
+> Lần đọc đầu tiên (hoặc khi phiên hết hạn), Zalo PC có thể tự tắt/bật lại trong vài giây để lấy session mới. Phiên đăng nhập lưu cục bộ tại `%LOCALAPPDATA%\zalo-unread-mcp` — không gửi đi đâu khác.
+
+## 💬 Dùng thế nào
+
+Chỉ cần nhắn:
+
+> "Kiểm tra tin nhắn Zalo chưa đọc hôm nay"
+> "Tóm tắt tin Zalo chưa đọc"
+
+Tool tự lọc bỏ các cuộc trò chuyện đang tắt thông báo, kéo toàn bộ tin nhắn chưa đọc, và **không bao giờ** gọi API đánh dấu đã đọc.
+
+## ⚠️ Lưu ý
+
+Đây là công cụ cá nhân, dùng chính session Zalo PC của bạn, thông qua API nội bộ không chính thức của Zalo — **không phải** sản phẩm được Zalo hỗ trợ. Dùng theo rủi ro của bạn.
+
+## 🔗 Liên kết
+
 - **npm:** https://www.npmjs.com/package/zalo-unread-mcp
-
-Yêu cầu: **Windows 64-bit**, đã cài và đăng nhập **Zalo PC**.
-
-## Cài đặt (không cần Python)
-
-### Cách 1 — npx (cần Node.js)
-```powershell
-npx -y zalo-unread-mcp
-```
-Tự dò các app AI có trên máy và ghi cấu hình MCP server cho từng app.
-
-### Cách 2 — Claude Desktop: kéo thả `.mcpb`
-1. Tải [`zalo-unread-mcp.mcpb`](zalo-unread-mcp.mcpb) ở trên.
-2. Mở Claude Desktop → **Settings → Extensions** → kéo file vừa tải vào (hoặc bấm **Install from file**).
-3. Thoát hẳn Claude Desktop rồi mở lại.
-
-### Cách 3 — Mọi app khác (Claude Code, Cursor, Codex, Gemini CLI, Antigravity...)
-1. Tải [`zalo-unread-mcp.exe`](zalo-unread-mcp.exe) ở trên.
-2. Bấm đúp để chạy — nó tự dò các app AI có trên máy và tự ghi cấu hình MCP server cho từng app.
-3. Thoát hẳn app AI rồi mở lại.
-
-> Lần đọc đầu tiên (hoặc khi phiên hết hạn), Zalo PC có thể bị tắt và mở lại trong vài giây để lấy session mới. Phiên đăng nhập lưu cục bộ tại `%LOCALAPPDATA%\zalo-unread-mcp`, không gửi đi đâu khác.
-
-## Dùng thế nào
-
-Chỉ cần nhắn: **"Kiểm tra tin nhắn Zalo chưa đọc hôm nay"** (hoặc *"Tóm tắt tin Zalo chưa đọc"*). Tool tự lọc các cuộc trò chuyện đang tắt thông báo, kéo toàn bộ tin nhắn chưa đọc, và **không bao giờ** gọi API đánh dấu đã đọc.
-
-## Lưu ý
-
-Đây là công cụ cá nhân, dùng chính session Zalo PC của bạn, thông qua API nội bộ không chính thức của Zalo — không phải sản phẩm được Zalo hỗ trợ. Dùng theo rủi ro của bạn.
+- **GitHub:** https://github.com/phuongnv2k/zalo-unread-mcp
 
 ## ☕ Donate
 
 Nếu công cụ này hữu ích, ủng hộ mình một ly cà phê qua MB Bank:
 
-<img src="assets/qr-donate.svg" alt="QR donate MB Bank" width="260" />
+<div align="center">
+<img src="assets/qr-donate.svg" alt="QR donate MB Bank" width="240" />
 
-- **Ngân hàng:** MB Bank
-- **Số tài khoản:** `816357`
-- **Chủ tài khoản:** NGUYỄN VIỆT PHƯƠNG
+| Ngân hàng | Số tài khoản | Chủ tài khoản |
+|---|---|---|
+| MB Bank | `816357` | NGUYỄN VIỆT PHƯƠNG |
+
+</div>
