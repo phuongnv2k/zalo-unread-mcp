@@ -6,7 +6,7 @@
 
 [![npm](https://img.shields.io/npm/v/zalo-unread-mcp?color=cb3837&label=npm&logo=npm)](https://www.npmjs.com/package/zalo-unread-mcp)
 [![platform](https://img.shields.io/badge/platform-Windows%2064--bit-0078D6?logo=windows)](#cài-đặt-không-cần-python)
-[![license](https://img.shields.io/badge/license-personal%20use-lightgrey)](#lưu-ý)
+[![license](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue)](LICENSE)
 [![GitHub](https://img.shields.io/badge/GitHub-repo-181717?logo=github)](https://github.com/phuongnv2k/zalo-unread-mcp)
 
 </div>
@@ -43,6 +43,10 @@ Tool tự lọc bỏ các cuộc trò chuyện đang tắt thông báo, kéo to�
 ## ⚠️ Lưu ý
 
 Đây là công cụ cá nhân, dùng chính session Zalo PC của bạn, thông qua API nội bộ không chính thức của Zalo — **không phải** sản phẩm được Zalo hỗ trợ. Dùng theo rủi ro của bạn.
+
+## 📄 License
+
+[PolyForm Noncommercial License 1.0.0](LICENSE) — **được dùng, sửa, chia sẻ tự do cho mục đích phi thương mại**; **không được dùng vào mục đích thương mại** (bán, tích hợp vào sản phẩm/dịch vụ trả phí...). Chi tiết xem file [`LICENSE`](LICENSE).
 
 ## 🔗 Liên kết
 
